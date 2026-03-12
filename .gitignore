@@ -1,0 +1,3 @@
+# Ignore all .parquet files
+*.parquet
+*.snappy.parquet
